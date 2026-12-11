@@ -8,7 +8,7 @@ Computes **Utility** and **Privacy** metrics to quantify the trade-off between i
 
 ## Overview
 
-This package evaluates two anonymization strategies against a benchmark question set drawn from the *[Text Anonymization Benchmark* (TAB) corpus](https://github.com/NorskRegnesentral/text-anonymization-benchmark):
+This package evaluates two anonymization strategies against a benchmark question set drawn from the [Text Anonymization Benchmark (TAB) corpus](https://github.com/NorskRegnesentral/text-anonymization-benchmark):
 
 - **Offline:** the corpus is anonymized by Presidio before ingestion; the retriever and generator never see raw PII.
 - **On-Demand:** the raw corpus is ingested as-is; Presidio anonymizes only the generated answer at query time.
